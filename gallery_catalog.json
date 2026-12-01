@@ -1,0 +1,186 @@
+[
+  {
+    "id": "api_10s",
+    "name": "API 10S",
+    "target": "Bacilles à Gram négatif",
+    "method": "API 10S",
+    "status": "À documenter",
+    "database_available": false
+  },
+  {
+    "id": "api_20e",
+    "name": "API 20E",
+    "target": "Entérobactéries et bacilles à Gram négatif non exigeants",
+    "method": "API 20E",
+    "status": "Disponible — 102 profils",
+    "database_available": true
+  },
+  {
+    "id": "api_20ne",
+    "name": "API 20NE",
+    "target": "Bacilles à Gram négatif non entériques",
+    "method": "API 20NE",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "rapid_20e",
+    "name": "Rapid 20E",
+    "target": "Entérobactéries",
+    "method": "Rapid 20E",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "api_20a",
+    "name": "API 20A",
+    "target": "Bactéries anaérobies",
+    "method": "API 20A",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "api_20c_aux",
+    "name": "API 20C AUX",
+    "target": "Levures",
+    "method": "API 20C AUX",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "api_50_chb",
+    "name": "API 50 CHB",
+    "target": "Bacillus et apparentés",
+    "method": "API 50 CHB",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "api_50_che",
+    "name": "API 50 CHE",
+    "target": "Entérobactéries",
+    "method": "API 50 CHE",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "api_50_chl",
+    "name": "API 50 CHL",
+    "target": "Bactéries lactiques",
+    "method": "API 50 CHL",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "api_campy",
+    "name": "API Campy",
+    "target": "Campylobacter et apparentés",
+    "method": "API Campy",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "api_candida",
+    "name": "API Candida",
+    "target": "Levures du genre Candida",
+    "method": "API Candida",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "api_coryne",
+    "name": "API Coryne",
+    "target": "Corynébactéries et genres apparentés",
+    "method": "API Coryne",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "api_listeria",
+    "name": "API Listeria",
+    "target": "Listeria spp.",
+    "method": "API Listeria",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "api_nh",
+    "name": "API NH",
+    "target": "Neisseria et Haemophilus",
+    "method": "API NH",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "api_staph",
+    "name": "API STAPH",
+    "target": "Staphylococcus spp.",
+    "method": "API STAPH",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "api_strep",
+    "name": "API STREP",
+    "target": "Streptococcus spp. et apparentés",
+    "method": "API STREP",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "id_32c",
+    "name": "ID 32C",
+    "target": "Levures",
+    "method": "ID 32C",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "id_32e",
+    "name": "ID 32E",
+    "target": "Entérobactéries",
+    "method": "ID 32E",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "id_32_staph",
+    "name": "ID 32 STAPH",
+    "target": "Staphylococcus spp.",
+    "method": "ID 32 STAPH",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "rapid_id_32a",
+    "name": "Rapid ID 32A",
+    "target": "Bactéries anaérobies",
+    "method": "Rapid ID 32A",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "rapid_id_32e",
+    "name": "Rapid ID 32E",
+    "target": "Entérobactéries",
+    "method": "Rapid ID 32E",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "rapid_id_32_strep",
+    "name": "Rapid ID 32 STREP",
+    "target": "Streptococcus spp.",
+    "method": "Rapid ID 32 STREP",
+    "status": "Base à constituer",
+    "database_available": false
+  },
+  {
+    "id": "auxacolor",
+    "name": "AUXACOLOR",
+    "target": "Levures",
+    "method": "AUXACOLOR",
+    "status": "Base à constituer",
+    "database_available": false
+  }
+]

@@ -1,0 +1,68 @@
+======================================================================
+RAPPORT DE VALIDATION — base API 20E
+======================================================================
+
+1) Espèces/profils présents : 102
+
+2) Noms de profils strictement dupliqués : 0
+
+   Profils avec des valeurs strictement identiques sous des noms différents : 0
+
+3) Profils incomplets (au moins une valeur manquante) : 0
+
+4) Réactions avec une valeur invalide (hors 0-100) : 0
+
+5) Valeurs inconnues (null) par colonne :
+   - ONPG   : 0
+   - ADH    : 0
+   - LDC    : 0
+   - ODC    : 0
+   - CIT    : 0
+   - H2S    : 0
+   - URE    : 0
+   - TDA    : 0
+   - IND    : 0
+   - VP     : 0
+   - GEL    : 0
+   - GLU    : 0
+   - MAN    : 0
+   - INO    : 0
+   - SOR    : 0
+   - RHA    : 0
+   - SAC    : 0
+   - MEL    : 0
+   - AMY    : 0
+   - ARA    : 0
+   - OX     : 0
+   - NO2    : 0
+   - N2     : 0
+   - MOB    : 0
+   - McC    : 0
+   - OF_O   : 0
+   - OF_F   : 0
+
+6) Colonne ARA manquante pour : 0 espèce(s)
+   -> ARA correctement renseigné pour les 102 profils.
+
+7) Profils auxquels il manque une colonne de test (clé absente) : 0
+
+8) Noms suspects (espaces multiples / espaces en début ou fin) : 0
+
+9) Espèces avec plusieurs profils numérotés distincts (conservés séparément, non fusionnés) :
+   - Enterobacter amnigenus : Enterobacter amnigenus 1, Enterobacter amnigenus 2
+   - Escherichia coli : Escherichia coli 1, Escherichia coli 2
+   - Hafnia alvei : Hafnia alvei 1, Hafnia alvei 2
+   - Pantoea spp : Pantoea spp 1, Pantoea spp 2, Pantoea spp 3, Pantoea spp 4
+   - Serratia odorifera : Serratia odorifera 1, Serratia odorifera 2
+   - Aeromonas hydrophila gr. : Aeromonas hydrophila gr. 1, Aeromonas hydrophila gr. 2
+   - Pasteurella multocida : Pasteurella multocida 1, Pasteurella multocida 2
+
+======================================================================
+RÉSUMÉ
+======================================================================
+Profils examinés                         : 102
+Profils avec ARA correctement renseigné  : 102
+Profils avec ARA inconnu                 : 0
+Profils dupliqués (nom strict)            : 0
+Profils incomplets                        : 0
+Réactions invalides                       : 0
